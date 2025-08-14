@@ -150,3 +150,45 @@ cursor: pointer;
 .Button{
     color:  #ff512f;
 }
+
+.features{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    gap: 15px;
+}
+.feature{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    height: 100%;
+    width: 25%;
+    /* border: 2px solid white; */
+    background-color: #424141;
+    border-radius: 7px;
+    box-shadow: 0px 0px 12px whitesmoke;
+}
+.content bold{
+    font-size: 1.4rem;
+}
+.feature img{
+    height: 100px;
+    width: 100px;
+}
+.feature img:hover{
+    animation: effect 0.7s ease-in-out;
+}
+@keyframes effect{
+    0% {
+        transform: scale(1) rotate3d(1, 2, 1, -45deg);
+    }
+    50% {
+        transform: scale(1.2) rotate3d(1, 2, 1, 45deg);
+    }
+    100% {
+        transform: scale(1) rotate3d(1, 2, 1, 0deg);
+    }
+
+}
